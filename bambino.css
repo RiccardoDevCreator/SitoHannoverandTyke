@@ -1,0 +1,471 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+
+  height:100%;
+
+  width: 100%;
+
+  margin: 0;
+
+  padding: 0;
+
+  border: 0;
+
+  background-image: url(immagini/icona-bambino.avif);
+
+  background-repeat: no-repeat;
+
+  background-size: cover;
+
+  font-family:'Century Gothic', sans-serif;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+* {
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  top: 0;
+  left: 0;
+  max-width: 100%;    
+  display: flex;
+
+}
+
+.logo {
+  
+  position: relative;
+  
+  top: 10px;
+  
+  left: 15px;
+  
+    }
+
+
+  h1 {
+  
+  font-weight: bold;
+  
+  font-size: 64px;
+  
+  text-align: center;
+  
+  color: white;
+
+  margin-top:50px;
+  
+  }
+  
+  
+  h2 {
+  
+  font-size: 30px;
+  
+  text-align: center;
+  
+  color: white;
+
+  margin-top:20px;
+  
+  }
+
+  h3 {
+
+    font-size: 24px;
+    
+    text-align: center;
+    
+    color: white
+    
+    }
+    
+    
+    h4 {
+    
+      font-size: 24px;
+    
+      text-align: center;
+      
+      color: white
+    
+    }
+
+    .paragrafo-personalizzato {
+      font-weight: bold;
+      font-size: 40px;
+      text-align: center;
+      color: white;
+      margin-bottom: 30px;
+      margin-top: 30px;
+  }
+
+
+    .center-text {
+
+      text-align: center;
+     
+      font-size: 20px;
+     
+      font-family: 'Century Gothic', sans-serif;
+     
+      margin-top: 50px;
+     
+      color: white;
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+       }
+
+       h5 {
+
+        font-size: 30px;
+      
+        text-align: center;
+        
+        color: white;
+
+        margin-top: 50px;
+
+        font-weight: bold;
+
+      }
+
+      .immagini-bambino {
+
+        display: flex;
+        
+        justify-content: space-around;
+        
+        flex-wrap: wrap;
+        
+        }
+
+        #immagine_maglietta_bambino,
+        #immagine_maglietta_lunga_bambino,
+        #immagine_felpa_bambino,
+        #immagine_giacca_bambino,
+        #immagine_guanti_bambino,
+        #immagine_pantaloni_bambino,
+        #immagine_calze_bambino,
+        #immagine_mutande_bambino {
+        
+        margin: 20px;
+        
+        }
+        
+        figure {
+        
+        text-align: center;
+        
+        }
+        
+        figcaption {
+        
+        color: orange;
+        
+        font-size: 20px;
+        
+        font-family: 'Century Gothic', sans-serif;
+        
+        margin-top: 10px;
+        
+        display: block;
+        
+        font-weight: bold;
+        
+        margin-left: 70px;
+        
+        }
+
+        #immagine_maglietta_bambino {
+        
+        margin-top: 100px;
+        
+        margin-left: 100px;
+        
+        height: 150px;
+        
+        width: 150px;
+        
+        }
+        
+        #immagine_maglietta_lunga_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 50px;
+        
+          height: 150px;
+          
+          width: 150px;
+        
+        }          
+        
+        #immagine_felpa_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 40px;
+          
+          height: 150px;
+          
+          width: 150px;
+        }
+        
+        #immagine_giacca_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 70px;
+          
+          height: 150px;
+          
+          width: 150px;
+        }
+        
+        #immagine_guanti_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 100px;
+          
+          height: 150px;
+          
+          width: 150px; 
+        }
+        
+        #immagine_pantaloni_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 100px;
+          
+          height: 150px;
+          
+          width: 150px; 
+        }
+        
+        #immagine_calze_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 100px;
+          
+          height: 150px;
+          
+          width: 150px; 
+        }
+        
+        
+        #immagine_mutande_bambino {
+        
+          margin-top: 100px;
+          
+          margin-left: 100px;
+          
+          height: 150px;
+          
+          width: 150px; 
+        }
+
+
+        .paragrafo-modificato {
+
+          font-size: 30px;
+          
+          text-align: center;
+          
+          color: white;
+        
+          margin-top: 150px;
+      
+          font-weight: bold;
+      
+      }
+
+
+  footer {
+      background-color: black;
+      bottom: 0;
+      height: fit-content;
+      color: white;
+      font-size: 1.5rem;
+      line-height: 1.8rem;
+      width: auto;
+      text-align: center;
+      margin-top: 200px;
+}     
+
+
+.social {
+      text-decoration: none;
+      color: #D6AE20;
+      text-align: center;
+}
+    
+    
+/* mouse over link */ 
+.social:hover {
+      color: white;
+}
+    
+    
+.contacts {
+      padding-top: 3rem;
+      text-align: center;
+      padding-bottom: 3rem;
+}
+    
+    
+.copyright {
+      font-size: 1rem;
+}
+
+@media only screen and (max-width: 1280px) and (max-height:1368px) {
+
+html, body {
+
+height: 100%;
+width: 100%;
+margin: 0;
+padding: 0;
+
+}
+
+body {
+background-image: url(immagini/icona-bambino.avif);
+background-repeat: no-repeat;
+background-size: 1280px 5500px; /* Larghezza x Altezza */
+font-family: 'Century Gothic', sans-serif;
+height: 100%;
+width: 100%;
+}
+
+h1,h2 {
+
+  margin-left: 30px;
+
+}
+
+figcaption {
+
+color:orange;
+  
+}
+
+#immagine_maglietta_bambino {
+
+margin-top: 100px;
+
+margin-left: 80px;
+
+height: 150px;
+
+width: 150px;
+
+}
+
+#immagine_maglietta_lunga_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 80px;
+
+  height: 150px;
+
+  width: 150px;
+
+}          
+
+#immagine_felpa_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px;
+}
+
+#immagine_giacca_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px;
+}
+
+#immagine_guanti_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px; 
+}
+
+#immagine_pantaloni_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px; 
+}
+
+#immagine_calze_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px; 
+}
+
+
+#immagine_mutande_bambino {
+
+  margin-top: 100px;
+
+  margin-left: 50px;
+
+  height: 150px;
+
+  width: 150px; 
+}
+
+footer {
+
+width: 1280px;
+  
+}
+
+}

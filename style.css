@@ -1,0 +1,487 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+
+  height:100%;
+
+  width:100%;
+
+  margin: 0;
+
+  padding: 0;
+
+  border: 0;
+
+  background-image: url(immagini/icona-sette.avif);
+
+  background-repeat: no-repeat;
+
+  background-size: cover;
+
+  font-family:'Century Gothic', sans-serif;
+  
+  }
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+/* header and navigation bar style */ 
+
+header {
+  width: 100%;
+  top: 0;
+  left: 0;
+  max-width: 100%;    
+  display: flex;
+}
+
+
+nav {
+  font-family: 'Century Gothic', sans-serif;
+  margin:auto;
+  margin-top:0px;
+  margin-left: 200px;
+  text-align: center;
+  gap: 25px;
+  height: 100px;
+  display: flex; 
+  z-index: 0; 
+  align-items: center;
+  font-size: 30px;
+}
+
+
+.nav-menu {
+
+text-align: center;
+
+  }
+
+
+.item {
+  display: inline-block; 
+  margin-top: 50px;
+  font-size: 1.3rem;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 25%;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* mouse over link */ 
+.item:hover {
+  color: rgb(255, 255, 255);
+  background-color: orange;
+  border-radius: 1em;
+}
+
+.logo {
+
+position: relative;
+
+top: 10px;
+
+left: 15px;
+
+}
+
+
+h1 {
+
+font-weight: bold;
+
+font-size: 64px;
+
+text-align: center;
+
+color: black;
+
+}
+
+
+h2 {
+
+font-size: 30px;
+
+text-align: center;
+
+color: black;
+
+margin-top: 5px;
+
+}
+
+
+h3 {
+
+font-size: 24px;
+
+text-align: center;
+
+color: white
+
+}
+
+
+h4 {
+
+font-size: 24px;
+
+text-align: center;
+
+color: white
+
+}
+
+h5, h6 {
+
+font-weight: bold;
+
+font-size: 30px;
+
+text-align: center;
+
+}
+
+.carousel-inner img {
+
+width: 500px;
+
+height: 500px;
+
+margin-left:430px;
+
+margin-bottom:250px;
+
+margin-top: 200px;
+
+}
+
+/* Aggiungi stili al testo sovrapposto */
+
+.carousel-caption {
+
+  position: absolute;
+
+  top: 50%;
+
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  color: orange;
+
+  margin-top: 230px;
+
+  text-align: center;
+}
+
+
+
+.carousel-control-prev span,
+.carousel-control-next span {
+
+font-size: 18px;
+
+color: black;
+
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+
+width: auto;
+
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+
+  height: 50px;
+
+  width: 50px;
+
+}
+
+footer {
+background-color: black;
+bottom: 0;
+height: fit-content;
+color: white;
+font-size: 1.5rem;
+line-height: 1.8rem;
+width: auto;
+text-align: center;
+}
+
+
+.social {
+text-decoration: none;
+color: #D6AE20;
+text-align: center;
+}
+
+
+/* mouse over link */ 
+.social:hover {
+color: white;
+}
+
+
+.contacts {
+padding-top: 3rem;
+text-align: center;
+padding-bottom: 3rem;
+}
+
+
+.copyright {
+font-size: 1rem;
+}
+
+
+.container {
+
+margin-top: 50px;
+
+display: flex;
+
+flex-direction: column;
+
+align-items: center;
+
+justify-content: space-between;
+
+font-size: 50px;
+
+}
+
+
+@media only screen and (max-width: 1280px) and (max-height:1368px) {
+
+html, body {
+
+height: 100%;
+width: 100%;
+margin: 0;
+padding: 0;
+
+}
+
+body {
+  background-image: url(immagini/icona-sette.avif);
+  background-repeat: no-repeat;
+  background-size: 1280px 2900px; /* Larghezza x Altezza */
+  font-family: 'Century Gothic', sans-serif;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+nav {
+  margin-left: 20px;
+  text-align: center;
+  gap: 10px; 
+  font-size: 20px;
+}
+
+.item {
+  margin-top: 20px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.logo {
+  left: 10px; 
+}
+
+h1 {
+  font-size: 30px;
+  margin-top:40px;
+  margin-left:20px;
+}
+
+h2 {
+  font-size: 20px; 
+  margin-top: 5px;
+  margin-left:20px;
+}
+
+.carousel-inner img {
+
+  width: 100%;
+
+  height: auto;
+
+  margin: 0;
+
+  margin-left:0px;
+
+  margin-bottom:200px;
+
+  margin-top: 200px;
+}
+
+.carousel-caption {
+  margin-top: 200px;
+
+  margin-left: 0px;
+}
+
+.carousel-control-prev span,
+.carousel-control-next span {
+
+font-size: 18px;
+
+color: black;
+
+}
+
+footer {
+
+  padding: 1rem;
+
+  font-size: 1rem; 
+
+  width:1280px;
+
+  margin: 0 auto
+
+}
+
+.container {
+  margin-top: 20px; 
+  font-size: 30px;
+  flex-direction: column;
+}
+
+.custom-container {
+max-width: 700px; /* Limita la larghezza massima del container a 700px */
+  margin: 0 auto;    /* Centra il container orizzontalmente */
+}
+
+}
+
+
+@media only screen and (max-width: 430px) and (max-height: 932px) {
+
+  html, body {
+
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  }
+
+  body {
+    background-image: url(immagini/icona-sette.avif);
+    background-repeat: no-repeat;
+    background-size: 1280px 2900px; /* Larghezza x Altezza */
+    font-family: 'Century Gothic', sans-serif;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  nav {
+    margin-left: 20px;
+    text-align: center;
+    gap: 10px; 
+    font-size: 20px;
+  }
+
+  .item {
+    margin-top: 20px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .logo {
+    left: 10px; 
+  }
+
+  h1 {
+    font-size: 30px;
+    margin-top:40px;
+    margin-left:20px;
+  }
+
+  h2 {
+    font-size: 20px; 
+    margin-top: 5px;
+    margin-left:20px;
+  }
+
+  .carousel-inner img {
+
+    width: 100%;
+
+    height: auto;
+
+    margin: 0;
+
+    margin-left:0px;
+
+    margin-bottom:200px;
+
+    margin-top: 760px;
+  }
+
+  .carousel-caption {
+    margin-top: 500px;
+
+    margin-left: 0px;
+  }
+
+  .carousel-control-prev span,
+  .carousel-control-next span {
+
+  font-size: 18px;
+
+  color: black;
+
+  margin-top: 550px;
+
+  }
+
+  footer {
+
+    padding: 1rem;
+
+    font-size: 1rem; 
+
+    width:1280px;
+
+    margin: 0 auto;
+
+    margin-top: 760px;
+
+  }
+
+  .container {
+    margin-top: 20px; 
+    font-size: 30px;
+    flex-direction: column;
+  }
+
+  .custom-container {
+  max-width: 700px; /* Limita la larghezza massima del container a 700px */
+    margin: 0 auto;    /* Centra il container orizzontalmente */
+  }
+  
+}
